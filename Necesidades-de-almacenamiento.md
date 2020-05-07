@@ -74,4 +74,4 @@ public class ConfigRepository {
 
 # Base de datos en línea
 
-Se ha desplegado un entorno de pre-producción en [https://geoguardian.live](https://geoguardian.live) con su respectiva api en [/api](https://geoguardian.live/api/example/). Desde el cliente Android, se lanzan diferentes peticiones al mismo tal y como se define en el documento de [Endpoints del servidor](https://github.com/TeamSecurityFirst/GeoGuardianWiki/wiki/Endpoints-del-servidor), convirtiéndolo, por tanto, en un lugar de almacenamiento en la nube.
+Se ha desplegado un entorno de pre-producción en [https://geoguardian.live](https://geoguardian.live) con su respectiva api en [/api](https://geoguardian.live/api/status/). Desde el cliente Android, se lanzan diferentes peticiones al mismo tal y como se define en el documento de [Endpoints del servidor](https://github.com/TeamSecurityFirst/GeoGuardianWiki/wiki/Endpoints-del-servidor), convirtiéndolo, por tanto, en un lugar de almacenamiento en la nube.
