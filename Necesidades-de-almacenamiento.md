@@ -1,5 +1,6 @@
 # Base de datos Room
 GeoGuardian implementa una base de datos Room para almacenar de forma permanente una serie de datos de configuración.
+
 Actualmente se almacena en una tabla config, información referente a la aceptación del EULA y el auth_token utilizado para autenticar al usuario contra el servidor web.
 
 Entidad de la tabla config:
