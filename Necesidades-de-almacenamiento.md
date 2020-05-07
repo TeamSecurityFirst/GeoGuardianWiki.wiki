@@ -3,7 +3,8 @@ GeoGuardian implementa una base de datos Room para almacenar de forma permanente
 Actualmente se almacena en una tabla config, información referente a la aceptación del EULA y el auth_token utilizado para autenticar al usuario contra el servidor web.
 
 Entidad de la tabla config:
-```@Entity
+```java
+@Entity
 public class ConfigDatabase implements Serializable {
 
     @PrimaryKey(autoGenerate = true)
@@ -15,31 +16,62 @@ public class ConfigDatabase implements Serializable {
     @ColumnInfo(name = "auth_token")
     private String auth_token;
 
-    public String getAuth_token() {
-        return auth_token;
+    /* Getters y setters */
+
+}
+```
+
+DAO de la tabla config:
+```java
+@Dao
+public interface DaoConfigDatabase {
+
+    @Insert
+    Long insertConfig(ConfigDatabase config);
+
+    @Query("SELECT * FROM ConfigDatabase")
+    //LiveData<List<ConfigDatabase>> fetchConfig();
+    ConfigDatabase fetchConfig();
+
+    @Update
+    void updateConfig(ConfigDatabase config);
+
+    @Query("DELETE FROM ConfigDatabase")
+    void deleteConfig();
+}
+```
+
+Base de datos de GeoGuardian:
+```java
+@Database(entities = {ConfigDatabase.class}, version = 2, exportSchema = false)
+public abstract class GeoguardianDatabase extends RoomDatabase {
+
+    //Aquí van las tablas (en forma de interfaz DAO) de la base de datos de geoguardian
+    public abstract DaoConfigDatabase DaoConfigDatabase();
+}
+```
+
+Repositorio de la tabla:
+```java
+public class ConfigRepository {
+
+    private String DB_NAME = "geoguardian";
+
+    private GeoguardianDatabase db;
+    public ConfigRepository(final Context context) {
+        db = Room.databaseBuilder(context, GeoguardianDatabase.class, DB_NAME).allowMainThreadQueries().fallbackToDestructiveMigration().build();
     }
 
-    public void setAuth_token(String auth_token) {
-        this.auth_token = auth_token;
+    public void initConfig() {
+        ConfigDatabase config = new ConfigDatabase();
+        config.setEula(false);
+        config.setAuth_token(null);
+        db.DaoConfigDatabase().insertConfig(config);
     }
 
-    public int getId() {
-        return id;
-    }
-
-    public void setId(int id) {
-        this.id = id;
-    }
-
-    public boolean isEula() {
-        return eula;
-    }
-
-    public void setEula(boolean eula) {
-        this.eula = eula;
-    }
-
-}```
+    /* ... */
+}
+```
 
 # Base de datos en línea
 
