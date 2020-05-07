@@ -21,3 +21,4 @@
 
 [10. Endpoints del servidor](https://github.com/TeamSecurityFirst/GeoGuardianWiki/wiki/Endpoints-del-servidor)
 
+[11. Necesidades de almacenamiento](https://github.com/TeamSecurityFirst/GeoGuardianWiki/wiki/Necesidades-de-almacenamiento)
