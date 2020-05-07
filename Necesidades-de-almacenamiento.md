@@ -30,7 +30,6 @@ public interface DaoConfigDatabase {
     Long insertConfig(ConfigDatabase config);
 
     @Query("SELECT * FROM ConfigDatabase")
-    //LiveData<List<ConfigDatabase>> fetchConfig();
     ConfigDatabase fetchConfig();
 
     @Update
@@ -46,7 +45,6 @@ Base de datos de GeoGuardian:
 @Database(entities = {ConfigDatabase.class}, version = 2, exportSchema = false)
 public abstract class GeoguardianDatabase extends RoomDatabase {
 
-    //Aquí van las tablas (en forma de interfaz DAO) de la base de datos de geoguardian
     public abstract DaoConfigDatabase DaoConfigDatabase();
 }
 ```
