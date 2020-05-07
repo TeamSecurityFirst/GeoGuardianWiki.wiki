@@ -76,7 +76,7 @@ Para ello, utiliza todos los medios de notificación que estos tengan activos.
 
 #### Ejemplo sin autenticación
 * Descripción: Devuelve un mensaje si la petición ha sido correcta
-* URL: _/api/example_
+* URL: _/api/status_
 * Autenticación: No
 * Método : GET
 
