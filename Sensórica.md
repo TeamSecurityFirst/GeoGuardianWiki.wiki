@@ -1,8 +1,5 @@
 Actualmente se hacen uso de dos grandes tipos de sensores
 
-### Geolocalización (GPS)
-
-Tal y como hemos comentado en secciones anteriores, la base de todas nuestras funcionalidades requiere la constante actualización de la localización por parte de los usuarios. Para esto, usamos el API de GooglePlayServices, _FusedLocationProvider_, combinando de manera optimizada diferentes señales del dispositivo para obtener su localización, como son el GPS (mediante combinación de sensores como sensores de posición o el giroscopio) y el Wi-Fi, lo que nos permite solicitar los datos más precisos disponibles o la mejor precisión posible sin consumo de energía adicional. El uso de esta API de alto nivel por parte de la aplicación se puede observar en mayor detalle [aquí](https://github.com/TeamSecurityFirst/GeoGuardianWiki/wiki/Geolocalizaci%C3%B3n).
 
 ### Sensor de iluminación
 
@@ -88,6 +85,10 @@ _Imagen en formato GIF a modo de demostración del cambio en el mapa_
 
 <img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/SensorImages/lighsensor.gif"  width="300"/>
 
+
+### Geolocalización (GPS)
+
+Tal y como hemos comentado en secciones anteriores, la base de todas nuestras funcionalidades requiere la constante actualización de la localización por parte de los usuarios. Para esto, usamos el API de GooglePlayServices, _FusedLocationProvider_, combinando de manera optimizada diferentes señales del dispositivo para obtener su localización, como son el GPS (mediante combinación de sensores como sensores de posición o el giroscopio) y el Wi-Fi, lo que nos permite solicitar los datos más precisos disponibles o la mejor precisión posible sin consumo de energía adicional. El uso de esta API de alto nivel por parte de la aplicación se puede observar en mayor detalle [aquí](https://github.com/TeamSecurityFirst/GeoGuardianWiki/wiki/Geolocalizaci%C3%B3n).
 
 
 
