@@ -22,7 +22,7 @@ En el OnCreate, obtenemos una instancia de _SensorManager_, necesario para la ge
 
 ```
 
-Posteriormente, debemos registrar un SensorEventListener (listener preparado para la escucha de los valores de los sensores) en el método onResume() y lo desregistramos en el onPause(). Además, en el propio método onResume, nos aseguramos de que el dispositivo actual tenga disponible el sensor de iluminación (algo extramedamente habitual hoy en día), para esto, solo es necesario comprobar que se ha registrado correctamente la instancia del sensor de luz creada previamente.
+Posteriormente, debemos registrar un SensorEventListener (listener preparado para la escucha de los valores de los sensores) en el método onResume(). Además, en el propio método onResume, nos aseguramos de que el dispositivo actual tenga disponible el sensor de iluminación (algo extramedamente habitual hoy en día), para esto, solo es necesario comprobar que se ha registrado correctamente la instancia del sensor de luz creada previamente. También lo desregistramos en el onPause().
 
 ```java
     @Override
