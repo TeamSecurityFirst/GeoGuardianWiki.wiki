@@ -82,7 +82,12 @@ Posteriormente, debemos registrar un SensorEventListener (listener preparado par
 
 Comentar que, debido a que es necesario tener una instancia cargada correctamente del mapa previo a hacer ningún tipo de cambio sobre él, se ha añadido un Handler de 1000ms para asegurarnos por completo que el mapa ha cargado previamente. De lo contrario, en ocaciones se detectaban antes cambios en la iluminación que la propia carga del mapa (obtenida en el método OnMapReady), lo que ocasionaba problemas en la aplicación.
 
-Respecto al método _onAccuracyChanged_, no ha sido incluir ninguna lógica, puesto que por el momento no hemos contemplado ningún uso del mismo en nuestra aplicación.
+Respecto al método _onAccuracyChanged_, no ha sido incluir ninguna lógica, puesto que por el momento no hemos contemplado ningún uso del mismo en nuestra aplicación. 
+
+_Imagen en formato GIF a modo de demostración del cambio en el mapa_
+
+<img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/SensorImages/lighsensor.gif"  width="300"/>
+
 
 
 
