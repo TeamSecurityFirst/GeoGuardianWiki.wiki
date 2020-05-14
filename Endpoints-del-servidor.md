@@ -2,7 +2,7 @@ Este documento lista los diferentes endpoints que forman la api rest del servido
 
 Para cada uno se comenta la URL, el método HTTP necesario y los campos necearios para la llamada.
 
-### Este documento está en construcción (última actualización v.1.0)
+### Este documento está en construcción (versión 0.6)
 
 
 ## Estado del API
