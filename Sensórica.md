@@ -81,9 +81,10 @@ Comentar que, debido a que es necesario tener una instancia cargada correctament
 
 Respecto al método _onAccuracyChanged_, no ha sido incluir ninguna lógica, puesto que por el momento no hemos contemplado ningún uso del mismo en nuestra aplicación. 
 
+<img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/SensorImages/lighsensor.gif"  width="300"/>
+
 _Imagen en formato GIF a modo de demostración del cambio en el mapa_
 
-<img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/SensorImages/lighsensor.gif"  width="300"/>
 
 
 ### Geolocalización (GPS)
