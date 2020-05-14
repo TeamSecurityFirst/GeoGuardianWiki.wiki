@@ -3,7 +3,7 @@ Actualmente se hacen uso de dos grandes tipos de sensores
 
 ### Sensor de iluminación
 
-Se ha incorporado un sensor de iluminación para poder permitir a los usuarios tener una visión del mapa en modo nocturna o de baja luz. De esta manera, si la luz ambiente del dispositiva no es lo suficientemente alta, el mapa, tanto en la clase del mapa principal, como en la edición de rutas, se pondrá en modo nocturno. De esta manera, permitiremos a los usuarios la opción de adaptar la interfaz gráfica a su luz ambiente, favorecienda su experiencia en la aplicación.
+Se ha incorporado un sensor de iluminación para poder permitir a los usuarios tener una visión del mapa en modo nocturno o de baja luz. De esta manera, si la luz ambiente del dispositivo no es lo suficientemente alta, el mapa (tanto en la clase del mapa principal, como en la edición de rutas) se pondrá en modo nocturno. De esta manera, permitiremos a los usuarios la opción de adaptar la interfaz gráfica a su luz ambiente, favoreciendo su experiencia en la aplicación.
 
 Su implementación se puede encontrar en la clase [Fragment Map](https://github.com/TeamSecurityFirst/GeoGuardian/blob/master/client/app/src/main/java/com/securityfirst/geoguardian/FragmentMap.java). Entre las características más importantes, destacan:
 
