@@ -7,7 +7,7 @@ Se ha incorporado un sensor de iluminación para poder permitir a los usuarios t
 
 Su implementación se puede encontrar en la clase [Fragment Map](https://github.com/TeamSecurityFirst/GeoGuardian/blob/master/client/app/src/main/java/com/securityfirst/geoguardian/FragmentMap.java). Entre las características más importantes, destacan:
 
-En el OnCreate, obtenemos una instancia de _SensorManager_, necesario para la gestión de los distintos sensores presentes en el dispositivo. A su vez, obtenemos una instancia de tipo _SensorLight_.
+En el OnCreate, obtenemos una instancia de _SensorManager_, necesario para la gestión de los distintos sensores presentes en el dispositivo. Gracias a esto, obtenemos una instancia de tipo _SensorLight_.
 
 ```java
     @Override
