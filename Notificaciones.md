@@ -23,8 +23,9 @@ Para poder enviar un mensaje por Telegram a nuestro usuarios, es necesario dispo
 3. El servidor envía al cliente el token.
 4. El cliente inicia una conversación con el bot, pasándole el token.
 5. Telegram "redirige" el mensaje a nuestro server (previamente se ha configurado un webhook que escucha las peticiones entrantes de Telegram)
-6. El servidor recibe el token y el chat_id y confirma que el token sea válido. Le asigna el chat_id al usuario (se envía un Telegram de bienvenida al usuario).
-7. Se guarda en Firebase el chat_id del usuario. El cliente, al ver que tiene un chat_id ya puede activar/desactivar sus notificaciones cuando quiera.
+6. El servidor recibe el token y el chat_id y confirma que el token sea válido. Le asigna el chat_id al usuario (se envía un Telegram de bienvenida).
+7. Se guarda en Firebase el chat_id del usuario. 
+8. El cliente, al ver que tiene un chat_id ya puede activar/desactivar sus notificaciones cuando quiera.
 
 ![Imagen de activación de notificaciones por Telegram](https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/diagrams/notifications/Telegram_Activacion.png)
 
