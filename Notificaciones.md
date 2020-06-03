@@ -1,4 +1,4 @@
-En esta entrada de la Wiki se explica cómo funciona el flujo de envío de notificaciones por cada uno de los tres medios disponibles en GeoGuardian: correo electrónico, Telegram Messeger y SMS. Para cada uno, se explica en qué consiste la activación (si fuera necesario) y el envío de notificaciones en sí mismo.
+En esta entrada de la Wiki se explica cómo funciona el flujo de envío de notificaciones por cada uno de los tres medios disponibles en GeoGuardian: correo electrónico, Telegram Messenger y SMS. Para cada uno, se explica en qué consiste la activación (si fuera necesario) y el envío de notificaciones en sí mismo.
 
 ## Correo electrónico
 
