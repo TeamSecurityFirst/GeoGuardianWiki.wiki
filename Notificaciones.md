@@ -2,7 +2,7 @@ En esta entrada de la Wiki se explica cómo funciona el flujo de envío de notif
 
 ## Correo electrónico
 
-Para el envío de correos electrónicos utilizaremos el servicio de SMTP de Googke, Django dispone de un wrapper (django.core.mail) que simplifica el envío de correos. Todas las notificaciones se enviarán utilizando un correo de Google que hemos creados para la app (geo.guardian.team@gmail.com).
+Para el envío de correos electrónicos utilizaremos el servicio de SMTP de Google, Django dispone de un wrapper (django.core.mail) que simplifica el envío de correos. Todas las notificaciones se enviarán utilizando un correo de Google que hemos creados para la app (geo.guardian.team@gmail.com).
 
 ### Activación
 No es necesario verificar el correo electrónico de nuestros usuarios pues ya se han logeado con una cuenta de Google a la cual enviaremos las notificaciones. En el caso de los usuarios anónimos, al no disponer de correo, no podrán recibir este tipo de notificaciones.
