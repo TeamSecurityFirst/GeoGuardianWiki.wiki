@@ -37,8 +37,8 @@ Una vez configurado el chat_id, el envío es muy simple, únicamente es necesari
 
 ## SMS
 
-Para el envío de SMS vamos a utilizar la API de Twilio. Twilio, ofrece una capa gratuita que nos sirve para probar como sería
-Sin embargo, para utilizar Twilio en producción sería necesario pasar a un plan de pago debido a una limitación de la capa gratuita: es necesario añadir los números de teléfono válidos a mano en la consola de Twilio si queremos enviarles un SMS. Para la realización de esta práctica hemos introducido nuestros números de teléfono para probar las notificaciones.
+Para el envío de SMS vamos a utilizar la API de Twilio. Twilio, ofrece una capa gratuita que nos sirve para enviar SMS.
+Sin embargo, existe una limitación de la capa de prueba: es necesario añadir los números de teléfono de destino a mano en la consola de Twilio si queremos enviarles un SMS. Para la realización de esta práctica hemos introducido nuestros números de teléfono para probar las notificaciones, pero, para utilizar Twilio en producción, sería necesario pasar a un plan de pago.
 
 ### Activación
 La activación de las notificaciones por SMS se podría llevar a cabo de manera simple permitiendo al usuario indicar un número de teléfono y a continuación comenzar a enviar los SMS a ese número. Sin embargo, vamos a verificar que el usuario introduce correctamente un número de teléfono de su propiedad.
