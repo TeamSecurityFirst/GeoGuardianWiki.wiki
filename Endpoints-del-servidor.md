@@ -1,8 +1,10 @@
+# Endpoints
+
 Este documento lista los diferentes endpoints que forman la api rest del servidor de la app Geoguardian.
 
 Para cada uno se comenta la URL, el método HTTP necesario y los campos necearios para la llamada.
 
-### Este documento está en construcción (versión 0.6)
+### Este documento está en construcción (versión 0.7)
 
 
 ## Estado del API
@@ -38,6 +40,13 @@ Para cada uno se comenta la URL, el método HTTP necesario y los campos neceario
     * username
     * firebase_id
     * email
+##### Route
+* Iniciar una ruta
+* URL: _/api/user/route/<geo_id>_
+* Autenticación: Yes
+* Método : POST
+* Params:
+    * profile
 
 #### Followers
 ##### Obtener followers
@@ -130,18 +139,12 @@ Para cada uno se comenta la URL, el método HTTP necesario y los campos neceario
 * Params:
     * altitude
     * longitude
-
-## Notificaciones
-##### Envío de notificaciones a la lista de seguidores
-* Descripción: Para el usuario indicado, envía el mensaje a todos sus seguidores.
-Para ello, utiliza todos los medios de notificación que estos tengan activos.
-* URL: _/api/send-notifications/_
-* Autenticación: Sí
-* Método : POST
-* Params:
-    * user_id
-    * message
-
+#### Obtener posición de los followings
+* Recupera la última posición de los seguidos del usuario.
+* URL: _/api/user/following/position_
+* Autenticación: Si
+* Método : GET
+    
 ## Sincronización Telegram
 ##### Generación del Telegram Token
 * Descripción: Para iniciar la sincronización con Telegram es necesario generar un Token
@@ -164,7 +167,78 @@ Para ello, utiliza todos los medios de notificación que estos tengan activos.
 * URL: _/api/telegram/sync/_
 * Autenticación: No
 * Método : POST
-* Body: Es necesario pasar un JSON con la información necesaria. Se sube un ejemplo a la rama de documentación.
+* Body: Es necesario pasar un JSON con la información necesaria, el formato es el siguiente (el campo de relevancia
+ es el CHAT_ID):
+```json
+{
+  "message": {
+    "message_id": 85,
+    "from": {
+        "id": <CHAT_ID>, 
+        "is_bot": "False", 
+        "first_name": <NAME>, 
+        "username": <USERNAME>, 
+        "language_code": "es"
+    },
+    "chat": {
+        "id": <CHAT_ID>,
+        "first_name": <NAME>, 
+        "username": <USERNAME>, 
+        "type": "private"
+    },
+    "date": 1587904182,
+    "text": "/start <TOKEN>",
+    "entities":
+        [{
+            "offset": 0,
+            "length": 6,
+            "type": "bot_command"
+        }]
+  }
+}
+```
+
+## Sincronización SMS
+##### Generación del SMS Token
+* Descripción: Para iniciar la sincronización con SMS es necesario generar un Token
+ que se asociará a un usuario/número. Se debe enviar el número de teléfono a sincronizar.
+* URL: _/api/sms/token/_
+* Autenticación: Sí
+* Método : POST
+* Params: 
+    * number (número teléfono, con prefijo)
+
+##### Activación del número de teléfono
+* Descripción: Para activar finalmente un número de télefono, el cliente enviará al servidor el token
+que ha recibido previamente por SMS.
+* URL: _/api/sms/sync/_
+* Autenticación: Sí
+* Método : POST
+* Params: 
+    * token
+
+## Geobreaks
+##### Informar de geobreak
+* Descripción: Se indica si un usuario ha entrado/salido de alguna de sus geofences y se notifica el movimiento 
+a sus seguidores si corresponde.
+* URL: _/user/geobreak/_
+* Autenticación: Sí
+* Metodo: POST
+* Body: Incluir en el cuerpo de la petición un JSON con siguiente formato:
+    * Si action = False: Salida de geofence.
+    * Si action = True: Entrada en geofence.
+```json
+[
+    {
+        "geofence_id": 3,
+        "action": "False"
+    },
+    {
+        "geofence_id": 4,
+        "action": "True"
+    }
+]
+```
 
 ## Pruebas
 
