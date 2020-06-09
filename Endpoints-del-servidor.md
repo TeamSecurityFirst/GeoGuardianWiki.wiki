@@ -1,10 +1,8 @@
-# Endpoints
-
 Este documento lista los diferentes endpoints que forman la api rest del servidor de la app Geoguardian.
 
-Para cada uno se comenta la URL, el método HTTP necesario y los campos necearios para la llamada.
+Para cada uno se comenta la URL, el método HTTP necesario y los campos para cada llamada.
 
-### Este documento está en construcción (versión 0.7)
+### Este documento está en construcción
 
 
 ## Estado del API
@@ -82,6 +80,13 @@ Para cada uno se comenta la URL, el método HTTP necesario y los campos neceario
 * Params:
     * token
     * active (opcional)
+##### Modifiación following (mediante ID)
+* Modifica el estado "activo/inactivo" de un following, pasándole su identificador.
+* URL: _/api/user/following/<following_id>_
+* Autenticación: Si
+* Método : POST
+* Params:
+    * active
 ##### Eliminar following
 * Elimina el seguido del usuario indicado.
 * URL: _/api/user/following/<following_id>_
@@ -221,7 +226,7 @@ que ha recibido previamente por SMS.
 ##### Informar de geobreak
 * Descripción: Se indica si un usuario ha entrado/salido de alguna de sus geofences y se notifica el movimiento 
 a sus seguidores si corresponde.
-* URL: _/user/geobreak/_
+* URL: _/api/user/geobreak/_
 * Autenticación: Sí
 * Metodo: POST
 * Body: Incluir en el cuerpo de la petición un JSON con siguiente formato:
