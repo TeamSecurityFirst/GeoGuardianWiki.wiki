@@ -11,11 +11,6 @@ Por otro lado adaptamos elementos de Material, entre ellos:
 * Bottom Sheet. Este elemento contiene una parte importante de funcionalidad, en la que mostramos los _fragments_ de _following_ y _followers_ y podemos acceder al menú de usuario. Es un elemento desplegable desde el inferior que permite acceder a las ubicaciones de los usuarios a los que seguimos y además a los métodos de notificación de nuestros seguidores.
 
 <kbd>
-<h1>Material Design Icons</h1>
-<img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/CapturasUI/materialicons.jpg" width="300"/>
-</kbd>
-
-<kbd>
 <h1>Floating Action Button</h1>
 <img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/CapturasUI/fabs.gif" width="300"/>
 </kbd>
@@ -23,5 +18,10 @@ Por otro lado adaptamos elementos de Material, entre ellos:
 <kbd>
 <h1>Bottom Sheet</h1>
 <img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/CapturasUI/bottomsheet.gif" width="300"/>
+</kbd>
+
+<kbd>
+<h1>Material Design Icons</h1>
+<img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/CapturasUI/materialicons.jpg" width="300"/>
 </kbd>
 
