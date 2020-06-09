@@ -4,11 +4,14 @@ Hemos adaptado la mayor parte del _layout_ con funcionalidad albergada en las pa
 
 Por otro lado adaptamos elementos de Material, entre ellos:
 
-* Material Design Icons. A lo largo de la aplicación hemos utilizado los iconos de este tema para decorar los diferentes elementos de la aplicación.
+* **Material Design Icons** 
+A lo largo de la aplicación hemos utilizado los iconos de este tema para decorar los diferentes elementos de la aplicación.
 
-* Floating Action Button. Hemos utilizado estos elementos para dar funcionalidad sobre el mapa principal: entrar y salir del modo edición, mover el mapa hacia nuestra ubicación, y añadir zonas de seguridad/peligro en la aplicación.
+* **Floating Action Button** 
+Hemos utilizado estos elementos para dar funcionalidad sobre el mapa principal: entrar y salir del modo edición, mover el mapa hacia nuestra ubicación, y añadir zonas de seguridad/peligro en la aplicación.
 
-* Bottom Sheet. Este elemento contiene una parte importante de funcionalidad, en la que mostramos los _fragments_ de _following_ y _followers_ y podemos acceder al menú de usuario. Es un elemento desplegable desde el inferior que permite acceder a las ubicaciones de los usuarios a los que seguimos y además a los métodos de notificación de nuestros seguidores.
+* **Bottom Sheet **
+Este elemento contiene una parte importante de funcionalidad, en la que mostramos los _fragments_ de _following_ y _followers_ y podemos acceder al menú de usuario. Es un elemento desplegable desde el inferior que permite acceder a las ubicaciones de los usuarios a los que seguimos y además a los métodos de notificación de nuestros seguidores.
 
 <kbd>
 <h1>Floating Action Button</h1>
