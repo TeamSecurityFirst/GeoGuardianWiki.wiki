@@ -25,6 +25,6 @@
 
 [12. Sensórica](https://github.com/TeamSecurityFirst/GeoGuardianWiki/wiki/Sens%C3%B3rica)
 
-[13. UI con Material](https://github.com/TeamSecurityFirst/GeoGuardianWiki/wiki/UI-con-Material)
+[13. UX con Material](https://github.com/TeamSecurityFirst/GeoGuardianWiki/wiki/UI-con-Material)
 
 [14. Notificaciones](https://github.com/TeamSecurityFirst/GeoGuardianWiki/wiki/Notificaciones)
