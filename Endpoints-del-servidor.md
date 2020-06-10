@@ -149,7 +149,21 @@ Para cada uno se comenta la URL, el método HTTP necesario y los campos para cad
 * URL: _/api/user/following/position_
 * Autenticación: Si
 * Método : GET
-    
+
+## Rutas
+##### Activar ruta
+* Iniciar una ruta
+* URL: _/api/user/route/<geo_id>_
+* Autenticación: Yes
+* Método : POST
+* Params:
+    * profile
+##### Desactivar ruta
+* Desactivar una ruta
+* URL: _/api/user/route/<geo_id>_
+* Autenticación: Yes
+* Método : DELETE
+
 ## Sincronización Telegram
 ##### Generación del Telegram Token
 * Descripción: Para iniciar la sincronización con Telegram es necesario generar un Token
