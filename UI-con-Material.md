@@ -2,7 +2,7 @@ En general, desde el inicio del desarrollo nos enfocamos más hacia un diseño m
 
 Hemos adaptado la mayor parte del _layout_ con funcionalidad albergada en las parte inferior derecha, sin un AppBar superior ya que nuestro menú se controla desde desplegable inferior.
 
-Cuando consideramos el mercado y audencia al que estaba dirigido nuestra aplicación, al tener una funcionalidad tan abierta, vimos que podría ser usada por cualquier tipo de persona que puede llegar a tener un smartphone, por eso hemos intentado simplificar al máximo el registro a la misma. No hemos pedido ningún tipo de dato ni información a introducir, dando la posibilidad de entrar tanto como anónimo o sincronizándote con tu cuenta de Google, en búsqueda de una seguridad constante (a pesar de ser una aplicación que te rastree, no te pediremos ningún dato comprometido).
+Cuando consideramos el mercado y audencia al que estaba dirigido nuestra aplicación, al tener una funcionalidad tan abierta, vimos que el usuario "target" podría ser cualquier tipo de persona que puede llegar a tener un smartphone. Por esto, hemos intentado simplificar al máximo el registro a la misma. No hemos pedido ningún tipo de dato ni información a introducir, dando la posibilidad de entrar tanto como anónimo o sincronizándote con tu cuenta de Google, en búsqueda de una seguridad constante (a pesar de ser una aplicación que te rastree, no te pediremos ningún dato comprometido).
 
 <img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/UX/UX_Login.jpg" width="300"/>
 
@@ -13,6 +13,11 @@ Además, una vez hayamos hecho el registro correctamente, ya no es necesario nin
 Siguiendo con esta línea, hemos decidido hacer propios de la aplicación unos colores claros y alegres. Estos logos están en sintonía con el logo de nuestra aplicación. Hemos considerado que un escudo plasmaría en gran medida lo que se intenta transmitir con lo que podemos ofrecer a nuestros usuarios.
 
 <img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/logos/logo_geo.png" width="300"/>
+
+Debido a tener un target tan amplio, hemos decidido simplificar al máximo el uso de la misma, definiendo prácticamente toda la funcionalidad en una misma pantalla, el mapa principal. El contexto del uso de la propia app también ha influído en esta decisión, muchos usuarios iniciaran las rutas cuando están en movimiento, por lo que es necesario plasmar una atención esencial a la aplicación para su creación. Las funcionalidades principales se pueden plasmar en, seguimiento de tus amigos, y creación de geofences y rutas, ambas en la misma pantalla.
+
+
+ 
 
 Por otro lado adaptamos elementos de Material, entre ellos:
 
