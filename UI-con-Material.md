@@ -20,7 +20,7 @@ Debido a tener un target tan amplio, hemos decidido simplificar al máximo el us
 
 <img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/UX/UX_ButtonDown_Clear.jpg" width="300"/>
 
-Como es la pantalla en la que el usuario va a estar la mayoría de su tiempo, las opciones estarán en constante interacción con el usuario. Hemos decidido situar los botones en la parte inferior debido a su comodidad, y a que "entorpezcan" lo menos posible el mapa.
+Como es la pantalla en la que el usuario va a estar la mayoría de su tiempo, las opciones estarán en constante interacción con el usuario. Hemos decidido situar los botones en la parte inferior debido a su comodidad, y a que "entorpezcan" lo menos posible el mapa. Hemos buscado no desvíar la atención del usuario a través de estos botones (y la barra de búsqueda), lo suficientemente intuitivos para poder prescindir de cualquier tipo de texto.
 
 
 Por otro lado adaptamos elementos de Material, entre ellos:
