@@ -29,6 +29,8 @@ Cuando ya se clickan este tipo de componentes, como la creación de una geofence
 
 
 
+
+
 Por otro lado adaptamos elementos de Material, entre ellos:
 
 * **Material Design Icons.** A lo largo de la aplicación hemos utilizado los iconos de este tema para decorar los diferentes elementos de la aplicación.
