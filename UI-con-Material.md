@@ -2,6 +2,18 @@ En general, desde el inicio del desarrollo nos enfocamos más hacia un diseño m
 
 Hemos adaptado la mayor parte del _layout_ con funcionalidad albergada en las parte inferior derecha, sin un AppBar superior ya que nuestro menú se controla desde desplegable inferior.
 
+Cuando consideramos el mercado y audencia al que estaba dirigido nuestra aplicación, al tener una funcionalidad tan abierta, vimos que podría ser usada por cualquier tipo de persona que puede llegar a tener un smartphone, por eso hemos intentado simplificar al máximo el registro a la misma. No hemos pedido ningún tipo de dato ni información a introducir, dando la posibilidad de entrar tanto como anónimo o sincronizándote con tu cuenta de Google, en búsqueda de una seguridad constante (a pesar de ser una aplicación que te rastree, no te pediremos ningún dato comprometido).
+
+<img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/UX/UX_Login.png" width="300"/>
+
+Además, una vez hayamos hecho el registro correctamente, ya no es necesario ningún tipo de input para volver a utilizarla.
+
+<img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/CapturasUI/UX_Login_Saving.jpg" width="300"/>
+
+Siguiendo con esta línea, hemos decidido hacer propios de la aplicación unos colores claros y alegres. Estos logos están en sintonía con el logo de nuestra aplicación. Hemos considerado que un escudo plasmaría en gran medida lo que se intenta transmitir con lo que podemos ofrecer a nuestros usuarios.
+
+<img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/CapturasUI/UX_Logo.jpg" width="300"/>
+
 Por otro lado adaptamos elementos de Material, entre ellos:
 
 * **Material Design Icons.** A lo largo de la aplicación hemos utilizado los iconos de este tema para decorar los diferentes elementos de la aplicación.
