@@ -38,7 +38,7 @@ La aplicación también permite salvar que usuarios de tu lista de seguidos, qui
 
 
 
-Por otro lado adaptamos elementos de Material, entre ellos:
+_Por otro lado adaptamos elementos de Material, entre ellos:_
 
 * **Material Design Icons.** A lo largo de la aplicación hemos utilizado los iconos de este tema para decorar los diferentes elementos de la aplicación.
 
