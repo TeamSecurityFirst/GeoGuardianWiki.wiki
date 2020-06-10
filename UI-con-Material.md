@@ -22,7 +22,7 @@ Debido a tener un target tan amplio, hemos decidido simplificar al máximo el us
 
 Como es la pantalla en la que el usuario va a estar la mayoría de su tiempo, las opciones estarán en constante interacción con el usuario. Hemos decidido situar los botones en la parte inferior debido a su comodidad, y a que "entorpezcan" lo menos posible el mapa. Hemos buscado no desvíar la atención del usuario a través de estos botones (y la barra de búsqueda), lo suficientemente intuitivos para poder prescindir de cualquier tipo de texto.
 
-Cuando ya se clickan este tipo de componentes, como la creación de una geofence o una ruta, se abrirán los diálogos en el medio de la pantalla, para facilitar el uso con una sola mano de la aplicación y que no tengan que cambiar su postura. Estos pop-ups ya tendrán texto para facilitar un mejor entendimiento de las opciones.
+Cuando ya se clickan este tipo de componentes, como la creación de una geofence o una ruta, se abrirán los diálogos en el medio de la pantalla, para facilitar el uso con una sola mano de la aplicación y que no tengan que cambiar su postura. Estos pop-ups ya tendrán texto (breve descripción) para facilitar un mejor entendimiento de las opciones.
 
 <img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/UX/UX_Dialog.jpg" width="300"/>
 
