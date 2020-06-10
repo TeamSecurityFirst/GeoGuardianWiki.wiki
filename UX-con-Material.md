@@ -26,6 +26,13 @@ Cuando ya se clickan este tipo de componentes, como la creación de una geofence
 
 <img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/UX/UX_Dialog.jpg" width="300"/>
 
+Respecto a las opciones, guardamos las preferencias de los clientes en dos distintos aspectos. El primero de ellos es sobre la configuración de sus notificaciones, pudiendo configurarlas en su pantalla de opciones.
+
+
+<img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/UX/UX_Profile.jpg" width="300"/>
+
+La aplicación también permite salvar que usuarios de tu lista de seguidos, quieres que aparezcan en el mapa, mediante un switch en el fragmento de seguidores/seguidos. 
+
 
 
 
