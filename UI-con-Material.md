@@ -16,8 +16,10 @@ Siguiendo con esta línea, hemos decidido hacer propios de la aplicación unos c
 
 Debido a tener un target tan amplio, hemos decidido simplificar al máximo el uso de la misma, definiendo prácticamente toda la funcionalidad en una misma pantalla, el mapa principal. El contexto del uso de la propia app también ha influído en esta decisión, muchos usuarios iniciaran las rutas cuando están en movimiento, por lo que es necesario plasmar una atención esencial a la aplicación para su creación. Las funcionalidades principales se pueden plasmar en, seguimiento de tus amigos, y creación de geofences y rutas, ambas en la misma pantalla.
 
+<img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/UX/UX_Following_In_Map.jpg" width="300"/>
 
- 
+<img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/UX/UX_ButtonDown_Clear.jpg" width="300"/>
+
 
 Por otro lado adaptamos elementos de Material, entre ellos:
 
