@@ -40,6 +40,18 @@ Por otro lado adaptamos elementos de Material, entre ellos:
 
 <img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/CapturasUI/fabs.gif" width="300"/>
 
+Con respecto a los botones "con estado", cambiamos su apariencia dependiendo de si están activados o no, como son el caso de las notificaciones activadas de tus followers o por ejemplo, si quieres que el following quieres que aparezca en el mapa o no (mediante un switch).
+
+<img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/UX/UX_Followingg.jpg" width="300"/>
+
+
+<img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/UX/UX_Followers.jpg" width="300"/>
+
+
+
+
+
+
 
 
 * **Bottom Sheet.** Este elemento contiene una parte importante de funcionalidad, en la que mostramos los _fragments_ de _following_ y _followers_ y podemos acceder al menú de usuario. Es un elemento desplegable desde el inferior que permite acceder a las ubicaciones de los usuarios a los que seguimos y además a los métodos de notificación de nuestros seguidores.
