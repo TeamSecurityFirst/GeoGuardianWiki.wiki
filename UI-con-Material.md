@@ -4,7 +4,7 @@ Hemos adaptado la mayor parte del _layout_ con funcionalidad albergada en las pa
 
 Cuando consideramos el mercado y audencia al que estaba dirigido nuestra aplicación, al tener una funcionalidad tan abierta, vimos que podría ser usada por cualquier tipo de persona que puede llegar a tener un smartphone, por eso hemos intentado simplificar al máximo el registro a la misma. No hemos pedido ningún tipo de dato ni información a introducir, dando la posibilidad de entrar tanto como anónimo o sincronizándote con tu cuenta de Google, en búsqueda de una seguridad constante (a pesar de ser una aplicación que te rastree, no te pediremos ningún dato comprometido).
 
-<img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/UX/UX_Login.png" width="300"/>
+<img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/UX/UX_Login.jpg" width="300"/>
 
 Además, una vez hayamos hecho el registro correctamente, ya no es necesario ningún tipo de input para volver a utilizarla.
 
