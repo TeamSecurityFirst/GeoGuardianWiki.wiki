@@ -1,4 +1,4 @@
-En esta sección se añadirán las capturas realizas mediante Android Studio, que han sido obtenidas como resultado de los Mockups previos.
+En esta sección se añadirán las capturas realizas mediante Android Studio en fases iniciales del proyecto, que han sido obtenidas como resultado de los Mockups previos.
 
 Al ejecutar la aplicación, la vista inicial será una pantalla de bienvenida donde el usuario se podrá registrar como anónimo como mediante su cuenta de google, además del respectivo aviso legal sobre los permisos de la aplicación.
 
