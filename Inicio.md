@@ -4,7 +4,7 @@
 * Ares Montes Rey -> CEO
    * [Comentar aquí tareas]
 * Moisés Romero García -> CTO
-   * [Comentar aquí tareas]
+   * Gestión de la infraestructura, empaquetado y gestión de geofences. Creación de los endpoints para la autenticación de los usuarios, creación de los endpoints para gestión de geofences y gestión de rutas.
 * Jacobo Fiano Salinas -> Backend
    * Activación y envío de las notificaciones. Creación de los endpoints de añadir/consultar/eliminar seguidores y seguidos; posiciones y geobreaks.  
 * Luis Fernando Cruz Ramos -> Xeolocalización
