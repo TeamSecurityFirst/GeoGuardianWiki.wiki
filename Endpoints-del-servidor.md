@@ -150,7 +150,7 @@ Para cada uno se comenta la URL, el método HTTP necesario y los campos para cad
 * Autenticación: Si
 * Método : GET
 
-## Rutas
+### Rutas
 ##### Activar ruta
 * Iniciar una ruta
 * URL: _/api/user/route/<geo_id>_
