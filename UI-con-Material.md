@@ -12,7 +12,7 @@ Además, una vez hayamos hecho el registro correctamente, ya no es necesario nin
 
 Siguiendo con esta línea, hemos decidido hacer propios de la aplicación unos colores claros y alegres. Estos logos están en sintonía con el logo de nuestra aplicación. Hemos considerado que un escudo plasmaría en gran medida lo que se intenta transmitir con lo que podemos ofrecer a nuestros usuarios.
 
-<img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/CapturasUI/UX_Logo.jpg" width="300"/>
+<img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/UX/UX_Logo.jpg" width="300"/>
 
 Por otro lado adaptamos elementos de Material, entre ellos:
 
