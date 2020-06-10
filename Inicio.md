@@ -1,5 +1,5 @@
 ## Integrantes
-**SecurityFirst**, o equipo que desenvolve esta aplicación, está formado polos seguintes integrantes:
+**SecurityFirst**, el equipo encargado del desarrollo de la aplicación está formado por los siguientes integrantes:
 
 * Ares Montes Rey -> CEO
    * [Comentar aquí tareas]
@@ -7,16 +7,16 @@
    * Gestión de la infraestructura, empaquetado y gestión de geofences. Creación de los endpoints para la autenticación de los usuarios, creación de los endpoints para gestión de geofences y gestión de rutas.
 * Jacobo Fiano Salinas -> Backend
    * Activación y envío de las notificaciones. Creación de los endpoints de añadir/consultar/eliminar seguidores y seguidos; posiciones y geobreaks.  
-* Luis Fernando Cruz Ramos -> Xeolocalización
-   * [Comentar aquí tareas]
-* Anxo Pérez Vila -> UX
+* Luis Fernando Cruz Ramos -> UX
+   * Gestión del aspecto general de la aplicación. Soporte en tareas de geolocalización y geofencing.
+* Anxo Pérez Vila -> Geolocalización
     * [Comentar aquí tareas]
 * Jorge Viteri Letamendía -> API
     * [Comentar aquí tareas]
 
 ## Descripción
-GeoGuardian é unha aplicación destinada a vixiar ós desprazamentos dos seus usuarios, de forma que, en caso de que ocorrese algún suceso inesperado durante o mesmo, envíe unha notificación de advertencia a unha persoa, ou grupo de persoas, de confianza.
+Geoguardian es una aplicación destinada a vigilar los desplazamientos de sus usuarios, de forma que en caso de que ocurra algún suceso inesperado durante el mismo, envíe una notificación de advertencia a una persona o grupo de personas de confianza.
 
-A aplicación traza rutas para que o usuario chegue ó seu destino e permite definir zonas de seguridade polas que o usuario pode transitar sen risco. En caso de desviacións, atrasos, paradas ou cambios bruscos da velocidade do usuario, enviaranse notificacións ás listas de actuación especificadas.
+La aplicación permite la creación de rutas para que el usuario llegue a su destino y permite definir zonas de seguridad y de peligro por las que el usuario puede transitar sin riesgo. En caso de que el usuario no llegue a su destino o se retrase, se enviarán notificaciones a las lista de actuación especificadas.
 
-GeoGuardian está especialmente ideada para cativos que se despracen sen supervisión física, persoas con demencias ou discapacidades, camiñantes, transportistas de mercancías valiosas ou persoas que queiran sentirse mais seguras ó recorrer zonas ou camiños dos que desconfían.
+GeoGuardian está especialmente pensada para niños que se desplacen sen supervisión física, personas con demencia o discapacidad, caminantes, transportistas de mercancías valiosas o personas que quieran sentirse más seguras al recorrer zonas o caminos de los que desconfían.
