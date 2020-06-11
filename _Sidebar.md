@@ -28,3 +28,6 @@
 [13. UX con Material](https://github.com/TeamSecurityFirst/GeoGuardianWiki/wiki/UX-con-Material)
 
 [14. Notificaciones](https://github.com/TeamSecurityFirst/GeoGuardianWiki/wiki/Notificaciones)
+
+[14. Cálculo de rutas](https://github.com/TeamSecurityFirst/GeoGuardianWiki/wiki/C%C3%A1lculo-de-rutass)
+
