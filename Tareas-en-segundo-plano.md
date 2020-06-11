@@ -87,3 +87,23 @@ La siguiente tarea asíncrona también se encuentra en _FragmentMap_ y se utiliz
         }
     }
 ```
+Finalmente, la última tarea asíncrona se encuentra en la clase *FragmentFollowing*, siendo muy similar a la anterior, aunque con este simplemente se pretende actualizar la lista de _followings_ tras añadir uno nuevo al grupo.
+
+```java
+  public class getFollowingsListTask extends AsyncTask<Void, Void, List<Following> > {
+        @Override
+        protected List<Following> doInBackground(Void... voids) {
+            List<Following> myFollowings = null;
+            do {
+                myFollowings = followingApi.getMyFollowing(FragmentMap.getInstance()
+                        .getFollowingPositionsFragment());
+            } while (myFollowings==null);
+            return myFollowings;
+        }
+
+        @Override
+        protected void onPostExecute( List<Following> result){
+            super.onPostExecute( result);
+        }
+    }
+```
