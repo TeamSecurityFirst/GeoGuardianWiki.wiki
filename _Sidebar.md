@@ -29,5 +29,5 @@
 
 [14. Notificaciones](https://github.com/TeamSecurityFirst/GeoGuardianWiki/wiki/Notificaciones)
 
-[15. Cálculo de rutas](https://github.com/TeamSecurityFirst/GeoGuardianWiki/wiki/C%C3%A1lculo-de-rutass)
+[15. Cálculo de rutas](https://github.com/TeamSecurityFirst/GeoGuardianWiki/wiki/C%C3%A1lculo-de-rutas)
 
