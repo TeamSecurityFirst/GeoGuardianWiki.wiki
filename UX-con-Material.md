@@ -37,7 +37,7 @@ _Por otro lado adaptamos elementos de Material, entre ellos:_
 
 * **Material Design Icons.** A lo largo de la aplicación hemos utilizado los iconos de este tema para decorar los diferentes elementos de la aplicación.
 
-* **Floating Action Button.** Hemos utilizado estos elementos para dar funcionalidad sobre el mapa principal: entrar y salir del modo edición, mover el mapa hacia nuestra ubicación, y añadir zonas de seguridad/peligro en la aplicación.
+* **Floating Action Button.** Hemos utilizado estos elementos para dar funcionalidad sobre el mapa principal: entrar y salir del modo edición, mover el mapa hacia nuestra ubicación, y añadir zonas de seguridad/peligro en la aplicación. Estos iconos se han construído como vectores para favorecer su adaptación en distintas resoluciones de pantalla.
 
 
 <img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/CapturasUI/fabs.gif" width="300"/>
