@@ -16,4 +16,11 @@ El flujo de creación y cálculo de rutas comienza en el cliente, cuando el usua
 
 <img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/Calculo_Rutas/Ruta_Obelisco.jpeg" width="300"/>
 
+Esta ruta se registrará en la pantalla de usuario, estando disponible para activarse en cualquier momento.
+
+<img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/Calculo_Rutas/Ruta_Nombre.jpeg" width="300"/>
+
+
+
+
 
