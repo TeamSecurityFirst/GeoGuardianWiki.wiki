@@ -28,3 +28,41 @@ El acceso a este servicio se produce en el fragmento correspondiente al mapa(don
         }
 
 ```
+# AsyncTask
+
+En este apartado también es preciso indicar que se han definido y empleado tres **asynctasks**. El primero ha sido definido en la clase _FragmentMap_ y se emplea para obtener el _bitmap_ de la foto del usuario que se va a dibujar en el mapa. El código se puede comprobar a continuación:
+
+```java
+  public class HttpGetRequest extends AsyncTask<String, Void, Bitmap> {
+        @Override
+        protected Bitmap doInBackground(String... params){
+            try {
+                URL url = new URL(params[0]);
+                HttpURLConnection connection = (HttpURLConnection) url.openConnection();
+                connection.setDoInput(true);
+                connection.connect();
+                InputStream input = connection.getInputStream();
+                Bitmap myBitmap = BitmapFactory.decodeStream(input);
+                int width = myBitmap.getWidth(), height = myBitmap.getHeight();
+                Bitmap output = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888);
+                final Path path = new Path();
+                path.addCircle(
+                        (float)(width / 2)
+                        , (float)(height / 2)
+                        , (float) Math.min(width, (height / 2))
+                        , Path.Direction.CCW);
+                final Canvas canvas = new Canvas(output);
+                canvas.clipPath(path);
+                canvas.drawBitmap(myBitmap, 0, 0, null);
+                return Bitmap.createScaledBitmap(output,80,80,false);
+            } catch (IOException e) {
+                e.printStackTrace();
+                return null;
+            }
+        }
+        @Override
+        protected void onPostExecute(Bitmap result){
+            super.onPostExecute(result);
+        }
+    }
+```
