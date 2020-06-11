@@ -66,3 +66,24 @@ En este apartado también es preciso indicar que se han definido y empleado tres
         }
     }
 ```
+La siguiente tarea asíncrona también se encuentra en _FragmentMap_ y se utiliza para delegar un bucle en el que se pretende obtener los _followings_ del servidor tras haber añadido un nuevo _following_.
+
+```java
+  public class getFollowingsTask extends AsyncTask<Void, Void, List<Following> > {
+        @Override
+        protected List<Following> doInBackground(Void... voids) {
+            List<FollowingPosition> followingPositions = null;
+            List<Following> followingList = null;
+            do{
+                followingPositions = geoLocationService.getMyFollowingPositions();
+                followingList = followingApi.getMyFollowing(followingPositions);
+            }while(followingList==null);
+            return followingList;
+        }
+
+        @Override
+        protected void onPostExecute( List<Following> result){
+            super.onPostExecute(result);
+        }
+    }
+```
