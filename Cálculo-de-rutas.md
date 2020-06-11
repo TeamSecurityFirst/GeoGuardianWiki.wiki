@@ -24,6 +24,16 @@ Cuando los usuarios quieran activarla, se mostrará un diálogo diciéndole que 
 
 <img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/Calculo_Rutas/Metodos_Desplazamiento.jpeg" width="300"/>
 
+De esta manera, la ruta quedará activa. En nuestro servidor se registrará una "task" en Django lista para ejecutarse en el tiempo estimado por nuestra entidad OSRM. Si el _id_ con la geofence creada en la ruta avisa de que el usuario ha entrado en su destino, esta tarea se desactivará. Por el contrario, si llega al tiempo establecido y no ha recibido este aviso, se hará una llamada a todos los contactos del usuario.
+
+Por último, se ha incluído un Handler de espera desde el cliente en cuanto se activa una ruta. De esta manera, se espera la respuesta del servidor que se ha calculado de manera correcta, junto con el tiempo estimado para ella. Los usuarios podrán consultar en todo momento cual es el tiempo de duración de la misma.
+
+<img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/Calculo_Rutas/Hora_Estimada.jpeg" width="300"/>
+
+
+
+
+
 
 
 
