@@ -10,6 +10,10 @@ El procedimiento requiere de una máquina **Linux** con **docker** instalado. Ad
 
 Se requiere indicar las instrucciones a seguir para crear y preparar los archivos de mapa necesarios. En este caso, crea 3 perfiles (andando, bici y coche) para el mapa de España, debido a que indicar un territorio superior, consumía demasiados recursos y tiempo (necesitamos el cálculo de las rutas de manera inmediata). Para ampliar esta información se puede acceder [aquí](https://github.com/TeamSecurityFirst/GeoGuardian/tree/c649b3f827a16186839b7d85e7541cfe4b707c2c/server/osrm). A pesar de tener una exactitud muy adecuada, desde nuestro backend hemos incluido un tiempo "buffer" de seguridad, aumentando un 20% el valor a la duración de la ruta que este servicio nos devuelve.
 
-El flujo de creación y cálculo de rutas comienza en el cliente, cuando el usuario quiere crear una ruta. Esto se hará
+El flujo de creación y cálculo de rutas comienza en el cliente, cuando el usuario quiere crear una ruta. Esto se hará cuando interaccione con la barra de búsqueda y selecciona una localización.
+
+<img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/Calculo_Rutas/Rutas_buscador.png" width="300"/>
+
+<img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/Calculo_Rutas/Ruta_Obelisco.jpeg" width="300"/>
 
 
