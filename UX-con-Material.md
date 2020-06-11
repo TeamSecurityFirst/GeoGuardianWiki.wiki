@@ -47,7 +47,7 @@ _Por otro lado adaptamos elementos de Material, entre ellos:_
 
 <img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/CapturasUI/fabs.gif" width="300"/>
 
-Con respecto a los botones "con estado", cambiamos su apariencia dependiendo de si están activados o no, como son el caso de las notificaciones activadas de tus followers o por ejemplo, si quieres que el following quieres que aparezca en el mapa o no (mediante un switch).
+Con respecto a los botones "con estado", cambiamos su apariencia dependiendo de si están activados o no, como son el caso de las notificaciones activadas de tus followers o por ejemplo, si quieres que el following quieres que aparezca en el mapa o no (mediante un switch). Esta característica también está presenta en el apartado de notificaciones de perfil de usuario.
 
 <img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/UX/UX_Followingg.jpg" width="300"/>
 
