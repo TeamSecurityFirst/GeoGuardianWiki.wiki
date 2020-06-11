@@ -8,25 +8,4 @@ Con el procedimiento aquí descrito se pueden arrancar una o varias instancias d
 
 El procedimiento requiere de una máquina **Linux** con **docker** instalado. Además, es necesario tener instalado **docker-compose** o, en su defecto, **portainer**, como microservicio ejecutándose en un contenedor.
 
-El archivo *process.sh* tiene las instrucciones a seguir para crear y preparar los archivos de mapa necesarios. En este caso, crea 3 perfiles (andando, bici y coche) para el mapa de España.
-**Atención**: Ejecutar process.sh es lento y consume una alta cantidad de recursos de RAM y CPU. Se recomiendan mínimo 4 cores y 24 GB de RAM.
-
-Una vez ejecutado *process.sh*, el *docker-compose.yml* indica cómo crear el stack de contenedores. Este docker-compose está en versión 2, por lo que es compatible de forma nativa con el administrador de stacks de portainer.
-
-Ejecutados estos pasos, la máquina estaría ejecutando 3 servicios en los puertos 5000, 5001 y 5002 para cada uno de los endpoints: andando, coche y bici, respectivamente. El argumento **--mmap** hace que estos endpoints sean más lentos a cambio de no consumir prácticamente nada de RAM, al contrario que el funcionamento normal e instantáneo pero con un coste de RAM de entre 16-32 GB.
-
-Finalmente, se podría publicar un endpoint unificando haciendo uso de un proxy inverso como Nginx usando la siguiente configuración de refenrecia:
-
-```
-server {
- listen 443 ssl http2;
- include ssl.conf;
- server_name osrm.example.com;
-
- location ~ ^/[a-z]+/v1/walk   { proxy_pass http://localhost:5000; proxy_set_header Host $http_host;}
- location ~ ^/[a-z]+/v1/car   { proxy_pass http://localhost:5001; proxy_set_header Host $http_host;}
- location ~ ^/[a-z]+/v1/bike   { proxy_pass http://localhost:5002; proxy_set_header Host $http_host;}
-
-}
-```  
-
+Se requiere indicar las instrucciones a seguir para crear y preparar los archivos de mapa necesarios. En este caso, crea 3 perfiles (andando, bici y coche) para el mapa de España, debido a que indicar un territorio superior, consumía demasiados recursos y tiempo (necesitamos el cálculo de las rutas de manera inmediata). Para ampliar esta información se puede acceder [aquí](https://github.com/TeamSecurityFirst/GeoGuardian/tree/c649b3f827a16186839b7d85e7541cfe4b707c2c/server/osrm)
