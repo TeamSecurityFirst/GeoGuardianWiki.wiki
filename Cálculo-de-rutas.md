@@ -8,6 +8,8 @@ Con el procedimiento aquí descrito se pueden arrancar una o varias instancias d
 
 El procedimiento requiere de una máquina **Linux** con **docker** instalado. Además, es necesario tener instalado **docker-compose** o, en su defecto, **portainer**, como microservicio ejecutándose en un contenedor.
 
-Se requiere indicar las instrucciones a seguir para crear y preparar los archivos de mapa necesarios. En este caso, crea 3 perfiles (andando, bici y coche) para el mapa de España, debido a que indicar un territorio superior, consumía demasiados recursos y tiempo (necesitamos el cálculo de las rutas de manera inmediata). Para ampliar esta información se puede acceder [aquí](https://github.com/TeamSecurityFirst/GeoGuardian/tree/c649b3f827a16186839b7d85e7541cfe4b707c2c/server/osrm).
+Se requiere indicar las instrucciones a seguir para crear y preparar los archivos de mapa necesarios. En este caso, crea 3 perfiles (andando, bici y coche) para el mapa de España, debido a que indicar un territorio superior, consumía demasiados recursos y tiempo (necesitamos el cálculo de las rutas de manera inmediata). Para ampliar esta información se puede acceder [aquí](https://github.com/TeamSecurityFirst/GeoGuardian/tree/c649b3f827a16186839b7d85e7541cfe4b707c2c/server/osrm). A pesar de tener una exactitud muy adecuada, desde nuestro backend hemos incluido un tiempo "buffer" de seguridad, aumentando un 20% el valor a la duración de la ruta que este servicio nos devuelve.
+
+El flujo de creación y cálculo de rutas comienza en el cliente, cuando el usuario quiere crear una ruta. Esto se hará
 
 
