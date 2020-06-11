@@ -33,11 +33,6 @@ Respecto a las opciones, guardamos las preferencias de los clientes en dos disti
 
 La aplicación también permite salvar que usuarios de tu lista de seguidos, quieres que aparezcan en el mapa, mediante un switch en el fragmento de seguidores/seguidos. 
 
-
-
-
-
-
 _Por otro lado adaptamos elementos de Material, entre ellos:_
 
 * **Material Design Icons.** A lo largo de la aplicación hemos utilizado los iconos de este tema para decorar los diferentes elementos de la aplicación.
