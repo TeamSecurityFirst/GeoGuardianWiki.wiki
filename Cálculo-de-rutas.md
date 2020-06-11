@@ -20,6 +20,13 @@ Esta ruta se registrará en la pantalla de usuario, estando disponible para acti
 
 <img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/Calculo_Rutas/Ruta_Nombre.jpeg" width="300"/>
 
+Cuando los usuarios quieran activarla, se mostrará un diálogo diciéndole que seleccione el método de desplazamiento. A nuestro backend, se hará una llamada con argumentos la localización de la ruta, y el método de desplazamiento (andando, en bici o en coche).
+
+<img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/Calculo_Rutas/Metodos_Desplazamiento.jpeg" width="300"/>
+
+
+
+
 
 
 
