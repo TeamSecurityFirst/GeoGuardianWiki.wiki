@@ -38,12 +38,12 @@ Una vez configurado el chat_id, el envío es muy simple, únicamente es necesari
 ## SMS
 
 Para el envío de SMS vamos a utilizar la API de Twilio. Twilio, ofrece una capa gratuita que nos sirve para enviar SMS.
-Sin embargo, existe una limitación de la capa de prueba: es necesario añadir los números de teléfono de destino a mano en la consola de Twilio si queremos enviarles un SMS. Para la realización de esta práctica hemos introducido nuestros números de teléfono para probar las notificaciones, pero, para utilizar Twilio en producción, sería necesario pasar a un plan de pago.
+Sin embargo, existe una limitación de la capa de prueba: es necesario añadir los números de teléfono de destino a mano en la consola de Twilio si queremos enviarles un SMS. Para la realización de esta práctica hemos introducido nuestros números de teléfono para probar las notificaciones, pero, para utilizar Twilio en producción, sería necesario pasar a un plan de pago. Por lo tanto, tras comprobar que Twilio funcionaba correctamente, hemos decidido introducir la cantidad mínima para pasar al plan de pago y evitar así dicha limitación.
 
 ### Activación
 La activación de las notificaciones por SMS se podría llevar a cabo de manera simple permitiendo al usuario indicar un número de teléfono y a continuación comenzar a enviar los SMS a ese número. A pesar de ello, hemos considerado necesario hacer una capa de verificación a mayores, comprobando que realmente el número que ha introducido es el correcto. Para esto, una vez es introducido el número de teléfono, al volver a clickar en activación por SMS, la aplicación pedirá al usuario que valide el código que se ha enviado por SMS al número en cuestión. De esta manera, nos aseguramos que el dispositivo sea realmente propiedad del usuario, y así evitar cualquier tipo de problemas.
 
-Para ello, utilizaremos la API de Google Play Services, SMS Retriever API que nos permite automatizar este proceso. Aunque permitiremos también al usuario hacerlo de manera manual, si así lo prefiriese (por ejemplo, si utiliza la app en una tablet y quiere introducir el número de su teléfono móvil).
+Para ello, utilizaremos la API de Google Play Services, SMS Retriever API que nos permite automatizar este proceso. Aunque permitiremos también al usuario hacerlo de manera manual, si así lo prefiriese (por ejemplo, si utiliza la app en una tablet y quiere introducir el número de su teléfono móvil) o si no se puediera recuperar el SMS de manera automática.
 
 1. El cliente quiere activar las notificaciones, por lo que envía al servidor su número de teléfono
 2. El servidor genera un token y se lo asigna a ese usuario
