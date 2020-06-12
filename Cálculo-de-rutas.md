@@ -22,7 +22,7 @@ Esta ruta se registrará en la pantalla de usuario, estando disponible para acti
 
 Cuando los usuarios quieran activarla, se mostrará un diálogo diciéndole que seleccione el método de desplazamiento. A nuestro backend, se hará una llamada con argumentos la localización de la ruta, y el método de desplazamiento (andando, en bici o en coche).
 
-<img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/Calculo_Rutas/Metodos_Desplazamiento.jpeg" width="300"/>
+<img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/Calculo_Rutas/Ruta_Dialogo.jpg" width="300"/>
 
 De esta manera, la ruta quedará activa. En nuestro servidor se registrará una _task_ en Django lista para ejecutarse en el tiempo estimado por nuestra entidad OSRM. Si el _id_ con la geofence creada en la ruta avisa de que el usuario ha entrado en su destino, esta tarea se desactivará. Por el contrario, si llega al tiempo establecido y no ha recibido este aviso, se hará una llamada a la notificación de todos los métodos de notificación los seguidores del usuario.
 
