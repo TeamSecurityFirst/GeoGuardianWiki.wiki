@@ -2,6 +2,7 @@
 [1. Inicio](https://github.com/TeamSecurityFirst/GeoGuardianWiki/wiki/Inicio)
 
 [2. Estado del arte](https://github.com/TeamSecurityFirst/GeoGuardianWiki/wiki/Estado-del-arte)
+
 ## Diseño
 [3. Arquitectura](https://github.com/TeamSecurityFirst/GeoGuardianWiki/wiki/Arquitectura)
 
@@ -9,6 +10,7 @@
 
 [4.2. Mockups tablet](https://github.com/TeamSecurityFirst/GeoGuardianWiki/wiki/Mockups-tablet)
 
+## Implementación
 [5. CapturasUI](https://github.com/TeamSecurityFirst/GeoGuardianWiki/wiki/Capturas-UI)
 
 [6. Actividades y fragmentos](https://github.com/TeamSecurityFirst/GeoGuardianWiki/wiki/Actividades-y-fragmentos)
