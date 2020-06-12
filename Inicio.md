@@ -11,8 +11,8 @@
    * Gestión del aspecto general de la aplicación. Soporte en tareas de geolocalización y geofencing.
 * Anxo Pérez Vila -> Geolocalización
     * [Comentar aquí tareas]
-* Jorge Viteri Letamendía -> API
-    * [Comentar aquí tareas]
+* Jorge Viteri Letamendía -> Tareas asíncronas y actualización de las posiciones.
+    * Las comunicaciones necesarias para la mantener las posiciones de los usuarios y las listas de estos actualizadas, requiriendo el empleo de tareas asíncronas.
 
 ## Descripción
 Geoguardian es una aplicación destinada a vigilar los desplazamientos de sus usuarios, de forma que en caso de que ocurra algún suceso inesperado durante el mismo, envíe una notificación de advertencia a una persona o grupo de personas de confianza.
