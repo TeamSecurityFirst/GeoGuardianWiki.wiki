@@ -1,4 +1,4 @@
-### Instalación del servidor _backend_de GeoGuardian
+### Instalación del servidor _backend_ de GeoGuardian
 
 Para instalar el servidor es necesario instalar el paquete [```geoguardian-server_1.1-0_amd64.deb```](https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/GeoGuardianEntrega/geoguardian-server_1.0-0_amd64.deb)en la máquina deseada mediante el siguiente comando:
 
