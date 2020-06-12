@@ -8,7 +8,7 @@ Con el procedimiento aquí descrito se pueden arrancar una o varias instancias d
 
 El procedimiento requiere de una máquina **Linux** con **docker** instalado. Además, es necesario tener instalado **docker-compose** o, en su defecto, **portainer**, como microservicio ejecutándose en un contenedor.
 
-Se requiere indicar las instrucciones a seguir para crear y preparar los archivos de mapa necesarios. En este caso, crea 3 perfiles (andando, bici y coche) para el mapa de España, debido a que indicar un territorio superior, consumía demasiados recursos y tiempo (necesitamos el cálculo de las rutas de manera inmediata). Para ampliar esta información se puede acceder [aquí](https://github.com/TeamSecurityFirst/GeoGuardian/tree/c649b3f827a16186839b7d85e7541cfe4b707c2c/server/osrm). A pesar de tener una exactitud muy adecuada, desde nuestro backend hemos incluido un tiempo "buffer" de seguridad, aumentando un 20% el valor a la duración de la ruta que este servicio nos devuelve.
+Se requiere indicar las instrucciones a seguir para crear y preparar los archivos de mapa necesarios. En este caso, crea 3 perfiles (andando, bici y coche) para el mapa de España, debido a que indicar un territorio superior, consumía demasiados recursos y tiempo (necesitamos el cálculo de las rutas de manera inmediata). Para ampliar esta información se puede acceder [aquí](https://github.com/TeamSecurityFirst/GeoGuardian/tree/c649b3f827a16186839b7d85e7541cfe4b707c2c/server/osrm). A pesar de tener una exactitud muy adecuada, desde nuestro backend hemos incluido un _delay_ de seguridad al tiempo del desplazamiento, aumentando un 20% el valor a la duración de la ruta que este servicio nos devuelve.
 
 El flujo de creación y cálculo de rutas comienza en el cliente, cuando el usuario quiere crear una ruta. Esto se hará cuando interaccione con la barra de búsqueda y selecciona una localización.
 
@@ -24,7 +24,7 @@ Cuando los usuarios quieran activarla, se mostrará un diálogo diciéndole que 
 
 <img src="https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/Calculo_Rutas/Metodos_Desplazamiento.jpeg" width="300"/>
 
-De esta manera, la ruta quedará activa. En nuestro servidor se registrará una "task" en Django lista para ejecutarse en el tiempo estimado por nuestra entidad OSRM. Si el _id_ con la geofence creada en la ruta avisa de que el usuario ha entrado en su destino, esta tarea se desactivará. Por el contrario, si llega al tiempo establecido y no ha recibido este aviso, se hará una llamada a todos los contactos del usuario.
+De esta manera, la ruta quedará activa. En nuestro servidor se registrará una _task_ en Django lista para ejecutarse en el tiempo estimado por nuestra entidad OSRM. Si el _id_ con la geofence creada en la ruta avisa de que el usuario ha entrado en su destino, esta tarea se desactivará. Por el contrario, si llega al tiempo establecido y no ha recibido este aviso, se hará una llamada a la notificación de todos los métodos de notificación los seguidores del usuario.
 
 Por último, se ha incluído un Handler de espera desde el cliente en cuanto se activa una ruta. De esta manera, se espera la respuesta del servidor que se ha calculado de manera correcta, junto con el tiempo estimado para ella. Los usuarios podrán consultar en todo momento cual es el tiempo de duración de la misma.
 
