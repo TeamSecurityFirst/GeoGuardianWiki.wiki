@@ -13,6 +13,7 @@ Aquí podrás navegar por la documentación en los siguientes apartados:
 
 [4.2. Mockups tablet](https://github.com/TeamSecurityFirst/GeoGuardianWiki/wiki/Mockups-tablet)
 
+## Implementación
 [5. CapturasUI](https://github.com/TeamSecurityFirst/GeoGuardianWiki/wiki/Capturas-UI)
 
 [6. Actividades y fragmentos](https://github.com/TeamSecurityFirst/GeoGuardianWiki/wiki/Actividades-y-fragmentos)
