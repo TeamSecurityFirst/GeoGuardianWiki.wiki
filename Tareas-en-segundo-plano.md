@@ -76,6 +76,11 @@ La siguiente tarea asíncrona también se encuentra en _FragmentMap_ y se utiliz
             List<FollowingPosition> followingPositions = null;
             List<Following> followingList = null;
             do{
+                try {
+                    Thread.sleep(1000);
+                } catch (InterruptedException e) {
+                    e.printStackTrace();
+                }
                 followingPositions = geoLocationService.getMyFollowingPositions();
                 followingList = followingApi.getMyFollowing(followingPositions);
             }while(followingList==null);
@@ -97,8 +102,12 @@ Finalmente, la última tarea asíncrona se encuentra en la clase _FragmentFollow
         protected List<Following> doInBackground(Void... voids) {
             List<Following> myFollowings = null;
             do {
-                myFollowings = followingApi.getMyFollowing(FragmentMap.getInstance()
-                        .getFollowingPositionsFragment());
+                try {
+                    Thread.sleep(1000);
+                } catch (InterruptedException e) {
+                    e.printStackTrace();
+                }
+                myFollowings = followingApi.getMyFollowing(FragmentMap.getInstance().getFollowingPositionsFragment());
             } while (myFollowings==null);
             return myFollowings;
         }
