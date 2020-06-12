@@ -2,9 +2,6 @@ Este documento lista los diferentes endpoints que forman la api rest del servido
 
 Para cada uno se comenta la URL, el método HTTP necesario y los campos para cada llamada.
 
-### Este documento está en construcción
-
-
 ## Estado del API
 #### Estado
 * Descripción: Devuelve un 200 si el servidor es accesible
