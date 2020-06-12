@@ -2,7 +2,7 @@
 **SecurityFirst**, el equipo encargado del desarrollo de la aplicación está formado por los siguientes integrantes:
 
 * Ares Montes Rey -> CEO
-   * [Comentar aquí tareas]
+   * Administración de la infraestructura e instalación y mantenimiento de los servicios de rutas de OSRM. Creación de la base de datos cliente y soporte en tareas puntuales. 
 * Moisés Romero García -> CTO
    * Gestión de la infraestructura, empaquetado y gestión de geofences. Creación de los endpoints para la autenticación de los usuarios, creación de los endpoints para gestión de geofences y gestión de rutas.
 * Jacobo Fiano Salinas -> Backend
