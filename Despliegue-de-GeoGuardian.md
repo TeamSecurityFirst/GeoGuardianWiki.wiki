@@ -88,6 +88,6 @@ $ sudo systemctl start geoguardian-uwgsgi.service geoguardian-celery.service
 ```
 
 
-### Instalación del cliente _frontend_de GeoGuardian
+### Instalación del cliente _frontend_ de GeoGuardian
 
 Para instalar el cliente es necesario instalar el fichero [```GeoGuardian-v1.0.apk```](https://github.com/TeamSecurityFirst/GeoGuardianWiki/blob/master/GeoGuardianEntrega/GeoGuardian-v1.0.apk) en la un dispositivo Android que ejecute una versión igual o superior a la 4.1 (es decir >= SDK 16). 
