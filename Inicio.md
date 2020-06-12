@@ -10,7 +10,7 @@
 * Luis Fernando Cruz Ramos -> UX
    * Gestión del aspecto general de la aplicación. Soporte en tareas de geolocalización y geofencing.
 * Anxo Pérez Vila -> Geolocalización
-    * [Comentar aquí tareas]
+    * Tareas de geolocalización y geofencing. Gestión y creación de las rutas desde el lado cliente. Sensórica de iluminación y Broadcast de los SMS.
 * Jorge Viteri Letamendía -> Tareas asíncronas y actualización de las posiciones.
     * Las comunicaciones necesarias para la mantener las posiciones de los usuarios y las listas de estos actualizadas, requiriendo el empleo de tareas asíncronas.
 
