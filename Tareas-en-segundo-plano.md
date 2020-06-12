@@ -1,17 +1,17 @@
-## Rastreamiento de la localización en segundo plano.
+## Rastreo de la localización del usuario en segundo plano.
 
 Como el principal objetivo de la aplicación es monitorizar los desplazamientos de los usuarios, para que, en caso de ocurrir algún desvío o problema inesperado, se pueda avisar a quien haya prefijado con antelación, creemos que es necesario tener un servicio en segundo plano relacionado con esta tarea.
 
-Se ha pensado tener un servicio que, en cuanto se abra la aplicación, este comprobando con una frecuencia relativamente alta(rango mínimo todavía por establecer) la posición actual de los usuarios. Para esto, se ha creado un servicio que envíe peticiones a nuestro servidor de manera que notifique estos cambios constamente.
+Se ha pensado tener un servicio que, en cuanto se abra la aplicación, este comprobando con una frecuencia relativamente alta(rango mínimo todavía por establecer) la posición actual de los usuarios. Para esto, se ha creado un servicio que envíe peticiones a nuestro servidor de manera que notifique estos cambios constantemente.
 
-En este servicio también se incluirán comprobaciones acerca de las Geofences. Los futuros usuarios podrán configurar tanto zonas seguras, como zonas peligrosas, permitiendo establecer un radio de acción para generar posibles avisos. Aprovechando estas actualizaciones constantes, también se verificará que el usuario este dentro de sus zonas seguras configuradas, de la misma manera, que no entre en ninguna zona "peligrosa".
+En este servicio también se incluirán comprobaciones acerca de las _Geofences_. Los futuros usuarios podrán configurar tanto zonas seguras, como zonas peligrosas, permitiendo establecer un radio de acción para generar posibles avisos. Aprovechando estas actualizaciones constantes, también se verificará que el usuario este dentro de sus zonas seguras configuradas, de la misma manera, que no entre en ninguna zona "peligrosa".
 
 En etapas iniciales, aún no hemos conseguido establecer una comunicación correcta con el servidor, por lo que actualmente, la única función del servicio, es iniciarse una vez se realice un login correcto, y registrar la posición del usuario cada unos pocos _ms_.
 
 El desarrollo actual del servicio se puede encontrar 
 [aquí](https://github.com/TeamSecurityFirst/GeoGuardian/blob/client-maps/client/app/src/main/java/com/securityfirst/geoguardian/services/GeoLocationService.java) 
 
-El acceso a este servicio se produce en el fragmento correspondiente al mapa(donde se indicará la localización actual del usuario) de tal manerá que implantaremos el método OnServiceConnected para corroborar que esta conexión se ha realizado con éxito.
+El acceso a este servicio se produce en el fragmento correspondiente al mapa(donde se indicará la localización actual del usuario) de tal manera que implantaremos el método OnServiceConnected para corroborar que esta conexión se ha realizado con éxito.
 
 ```java
    private ServiceConnection mConnection = new ServiceConnection() {
@@ -30,7 +30,7 @@ El acceso a este servicio se produce en el fragmento correspondiente al mapa(don
 ```
 ## AsyncTask
 
-En este apartado también es preciso indicar que se han definido y empleado tres **asynctasks**. El primero ha sido definido en la clase _FragmentMap_ y se emplea para obtener el _bitmap_ de la foto del usuario que se va a dibujar en el mapa. El código se puede comprobar a continuación:
+En este apartado también es preciso indicar que se han definido y empleado tres **AsyncTasks**. El primero ha sido definido en la clase _FragmentMap_ y se emplea para obtener el _bitmap_ de la foto del usuario que se va a dibujar en el mapa. El código se puede comprobar a continuación:
 
 ```java
   public class HttpGetRequest extends AsyncTask<String, Void, Bitmap> {
@@ -66,6 +66,7 @@ En este apartado también es preciso indicar que se han definido y empleado tres
         }
     }
 ```
+
 La siguiente tarea asíncrona también se encuentra en _FragmentMap_ y se utiliza para delegar un bucle en el que se pretende obtener los _followings_ del servidor tras haber añadido un nuevo _following_.
 
 ```java
@@ -87,7 +88,8 @@ La siguiente tarea asíncrona también se encuentra en _FragmentMap_ y se utiliz
         }
     }
 ```
-Finalmente, la última tarea asíncrona se encuentra en la clase *FragmentFollowing*, siendo muy similar a la anterior, aunque con este simplemente se pretende actualizar la lista de _followings_ tras añadir uno nuevo al grupo.
+
+Finalmente, la última tarea asíncrona se encuentra en la clase _FragmentFollowing_, siendo muy similar a la anterior, aunque con este simplemente se pretende actualizar la lista de _followings_ tras añadir uno nuevo al grupo.
 
 ```java
   public class getFollowingsListTask extends AsyncTask<Void, Void, List<Following> > {
