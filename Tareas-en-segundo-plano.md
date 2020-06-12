@@ -1,4 +1,4 @@
-# Rastreamiento de la localización en segundo plano.
+## Rastreamiento de la localización en segundo plano.
 
 Como el principal objetivo de la aplicación es monitorizar los desplazamientos de los usuarios, para que, en caso de ocurrir algún desvío o problema inesperado, se pueda avisar a quien haya prefijado con antelación, creemos que es necesario tener un servicio en segundo plano relacionado con esta tarea.
 
@@ -28,7 +28,7 @@ El acceso a este servicio se produce en el fragmento correspondiente al mapa(don
         }
 
 ```
-# AsyncTask
+## AsyncTask
 
 En este apartado también es preciso indicar que se han definido y empleado tres **asynctasks**. El primero ha sido definido en la clase _FragmentMap_ y se emplea para obtener el _bitmap_ de la foto del usuario que se va a dibujar en el mapa. El código se puede comprobar a continuación:
 
